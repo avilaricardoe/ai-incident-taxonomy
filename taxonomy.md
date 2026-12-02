@@ -1,6 +1,6 @@
 # The taxonomy
 
-Per failure mode: what it looks like, the detection signal worth building, the first response, and the prevention that actually works. Severity depends on your domain; a phantom booking is an annoyance for a newsletter bot and a disaster for a service business.
+Per failure mode: what it looks like, the detection signal worth building, the first response, and the prevention that actually works. Severity depends on your domain; a phantom booking is an annoyance for a newsletter agent and a disaster for a service business.
 
 ## Class 1: Answer failures
 

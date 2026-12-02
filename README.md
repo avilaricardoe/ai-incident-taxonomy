@@ -1,6 +1,6 @@
 # AI Incident Taxonomy
 
-Named failure modes for production AI agents, with detection signals and first-response runbooks.
+Named failure modes for production AI agents. Each comes with a detection signal, a first response, and a prevention.
 
 When a deterministic system breaks, the stack trace names the failure. When an AI agent breaks, the first twenty minutes of the incident are usually spent describing what is even happening. Naming the failure modes fixes that: "this is a loop trap" starts the right runbook immediately, the same way "this is a memory leak" does.
 
@@ -24,4 +24,4 @@ Adopt the names. Put the detection signals into your monitoring. Write the first
 
 - [ai-release-readiness-framework](https://github.com/avilaricardoe/ai-release-readiness-framework): the release gates that catch most of these before production.
 
-Maintained by Ricardo Avila, AI delivery lead and senior TPM in Austin, TX. More at [512ai.co](https://512ai.co).
+Maintained by Ricardo Avila. I work as an AI delivery lead and senior TPM in Austin, TX; more at [512ai.co](https://512ai.co).
